@@ -27,7 +27,7 @@
 
 - **전남대학교** 통계학 · 데이터사이언스 복수전공
 - SK AX **SKALA** AI 서비스 개발 부트캠프 4기 (2026.07 ~, 광주 캠퍼스)
-- 관심 분야: **핀테크**, **LLM / AI 서비스 개발**
+- 관심 분야: **LLM / AI 서비스 개발**
 - 요즘 공부 중: RAG · LangGraph Agent, LLM 파인튜닝, MSA · Kubernetes
 - 목표: 통계적 사고와 AI 기술을 엮어 **실제로 쓰이는 서비스**를 만드는 개발자
 
@@ -49,7 +49,7 @@
 
 | 프로젝트 | 설명 | 키워드 |
 |:--|:--|:--|
-| **Docktimize** | 울산 터미널 선박 체선료 최적화 Agent (SKALA 파이널, 6인 팀) | `AI Agent` `최적화` |
+| **Docktimize** | 선박 비용 최적화 Agent | `AI Agent` `최적화` |
 | **CoreWatch** | MME 데이터 기반 통신 코어 이상 탐지 서비스 | `Anomaly Detection` `B2B` |
 | **저작권 판례 RAG** | Baseline RAG 성능 개선 챌린지 | `Advanced RAG` |
 | **LLM 파인튜닝** | Qwen2.5-1.5B LoRA/SFT — Base vs Fine-tuned vs RAG 비교 평가 | `LoRA` `PyTorch` |
